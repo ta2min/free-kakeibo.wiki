@@ -60,7 +60,7 @@ Response 200 OK
 
 
 
-###### ここより以下のAPIにはJEW認証が必要
+###### ここより以下のAPIにはJWT認証が必要
 
 Request headers
 
