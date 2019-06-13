@@ -8,12 +8,6 @@ POST　/api/auth/jwt/create
 
 Request body
 
-```json
-{
-	"date": "2019-04-01"
-}
-```
-
 ```application/json
 {
     "username": "hoge",
@@ -38,15 +32,9 @@ POST	/api/auth/jwt/refresh
 
 Request body
 
-```json
-{
-	"date": "2019-04-01"
-}
-```
-
 ```application/json
 {
- "refresh": "hogehogehoge"   
+ 	"refresh": "hogehogehoge"   
 }
 ```
 
@@ -60,7 +48,7 @@ Response 200 OK
 
 
 
-###### ここより以下のAPIにはJWT認証が必要
+#### ここより以下のAPIにはJEW認証が必要なのでヘッダーに以下を追加
 
 Request headers
 
@@ -147,12 +135,6 @@ Response 200 OK
 PUT　api/kakeibo/{id}/
 
 Request body
-
-```json
-{
-	"date": "2019-04-01"
-}
-```
 
 ```json
 {
