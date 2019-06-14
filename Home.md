@@ -216,6 +216,7 @@ Request body
 ```json
 {
 	"category_name": "雑費",
+        "balance_label": 0,
 	"user": 2
 }
 ```
@@ -226,6 +227,7 @@ Response 201Created
 {
 	"id": 3,
 	"category_name": "雑費",
+        "balance_label": 0,
 	"user": 2
 }
 ```
@@ -250,6 +252,7 @@ Response 200 OK
 {
 	"id": 1,
 	"category_name": "交通費",
+
 	"user": 1
 }
 ```
@@ -263,6 +266,7 @@ Request body
 ```json
 {
 	"category_name": "食費",
+        "balance_label": 0,
 	"user": 1
 }
 ```
@@ -273,6 +277,7 @@ Response 200 OK
 {
 	"id": 1,
 	"category_name": "食費",
+        "balance_label": 0,
 	"user": 1
 }
 ```
@@ -295,6 +300,7 @@ Response 200 OK
 {
     "id": 1,
     "category_name": "交通費",
+    "balance_label": 0,
     "user": 1
 }
 ```
